@@ -31,7 +31,3 @@ This repository contains a multi-page architecture for easy navigation:
 - **Social Integration:** Quick links to LinkedIn, Instagram, and Facebook.
 - **Resume Download:** Built-in functionality for visitors to download my CV.
 - **Dynamic UI:** Smooth transitions and modern profile presentation.
-
-## 🚥 How to Run Locally
-1. **Clone the repository:**
-   ```bash
